@@ -8,6 +8,8 @@
 
 ## Resumen del Proyecto
 
+[![Leer Reporte IEEE](https://img.shields.io/badge/📄_Leer_Documento_IEEE-PDF-blueviolet?style=for-the-badge)](Paper_IEEE.pdf)
+
 Este proyecto implementa un *pipeline* de Machine Learning de extremo a extremo diseñado para extraer inteligencia clínica y sociológica de la **Encuesta Global de Salud Escolar (GSHS) 2013 - El Salvador**. El objetivo principal es dotar al Ministerio de Salud (MINSAL) y al sistema educativo nacional de herramientas analíticas para abordar dos problemáticas críticas en la adolescencia:
 
 * **Tarea A (Salud Física):** Estimación del Índice de Masa Corporal (IMC) basada en factores conductuales.
