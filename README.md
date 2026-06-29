@@ -10,6 +10,8 @@
 
 [![Leer Reporte IEEE](https://img.shields.io/badge/📄_Leer_Documento_IEEE-PDF-blueviolet?style=for-the-badge)](Paper_IEEE.pdf)
 
+[![Abrir Notebook](https://img.shields.io/badge/💻_Explorar_Jupyter_Notebook-ipynb-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](notebook.ipynb)
+
 Este proyecto implementa un *pipeline* de Machine Learning de extremo a extremo diseñado para extraer inteligencia clínica y sociológica de la **Encuesta Global de Salud Escolar (GSHS) 2013 - El Salvador**. El objetivo principal es dotar al Ministerio de Salud (MINSAL) y al sistema educativo nacional de herramientas analíticas para abordar dos problemáticas críticas en la adolescencia:
 
 * **Tarea A (Salud Física):** Estimación del Índice de Masa Corporal (IMC) basada en factores conductuales.
@@ -58,7 +60,7 @@ El sistema se evaluó asumiendo el asimétrico *costo humano del error* en psiqu
 
 ## Requisitos y Reproducibilidad
 
-El proyecto está contenido en un *Jupyter Notebook* estructurado secuencialmente. 
+El proyecto está contenido en un *Jupyter Notebook* estructurado secuencialmente.
 
 ### Dependencias Principales
 ```text
