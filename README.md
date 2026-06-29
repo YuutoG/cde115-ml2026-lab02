@@ -97,7 +97,3 @@ pip install -r requirements.txt
 ## Licencia y Uso Académico
 
 Este proyecto ha sido desarrollado con fines académicos y de investigación en el área de ingeniería de sistemas aplicada a la salud pública, utilizando los datos de libre uso de la Encuesta Global de Salud Escolar (GSHS).
-
-```
-
-```
